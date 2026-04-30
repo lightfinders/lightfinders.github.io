@@ -46,6 +46,22 @@
             height: auto;
         }
 
+        .stack {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 32px;
+            max-width: 480px;
+        }
+
+        .description {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            color: #ffffff;
+            font-size: 14px;
+            line-height: 1.6;
+            text-align: left;
+        }
+
         /* Mobile styles */
         @media (max-width: 768px) {
             .container {
@@ -61,16 +77,26 @@
                 max-width: 250px;
                 max-height: 150px;
             }
+
+            .description {
+                font-size: 13px;
+            }
         }
     </style>
 </head>
 <body>
 <div class="container">
     <div class="half left">
-        <a href="https://www.linkedin.com/company/lightfinder/about/"><img src="text-white.svg" alt="Left Logo" class="logo"></a>
+        <div class="stack">
+            <a href="https://www.linkedin.com/company/lightfinder/about/"><img src="text-white.svg" alt="Left Logo" class="logo"></a>
+            <p class="description">Lightfinder is a small-isch tech company with a focus on social impact, whether trough improving aviation safety or improve social services for youth at risk. We both work as consultants and develop or own products (such as Allie). We are curious and problemsolving and deliver on our deadlines.</p>
+        </div>
     </div>
     <div class="half right">
-        <a href="https://allie.nu"><img src="allie-logotyp_gul_tagline.svg" alt="Right Logo" class="logo"></a>
+        <div class="stack">
+            <a href="https://allie.nu"><img src="allie-logotyp_gul_tagline.svg" alt="Right Logo" class="logo"></a>
+            <p class="description">Barnets delaktighet är avgörande i allt förändringsarbete. Allie är en digital plan för barnet och alla dess allierade, lätt att använda, trygg och säker. Allie samlar barnet, familjen, nätverket och professionen för att agera tillsammans, sätta mål och fira framsteg längs vägen.</p>
+        </div>
     </div>
 </div>
 </body>
