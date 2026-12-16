@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lightfinder is a tech company which focuses of solving challenges, whether for our customers we do consultancy for or in our own products">
+    <title>Lightfinder</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        .half {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .half.left {
+            background-color: #173c66;
+        }
+
+        .logo {
+            max-width: 300px;
+            max-height: 200px;
+            width: 100%;
+            height: auto;
+        }
+
+        .stack {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 32px;
+            max-width: 480px;
+        }
+
+        .description {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            color: #ffffff;
+            font-size: 14px;
+            line-height: 1.6;
+            text-align: left;
+        }
+
+        /* Mobile styles */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .half {
+                flex: 1;
+                min-height: 50vh;
+            }
+
+            .logo {
+                max-width: 250px;
+                max-height: 150px;
+            }
+
+            .description {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="half left">
+        <div class="stack">
+            <a href="https://www.linkedin.com/company/lightfinder/about/"><img src="text-white.svg" alt="Left Logo" class="logo"></a>
+            <p class="description">Lightfinder is a small(ish) tech company with a focus on social impact, whether through improving aviation safety or improve social services for youth at risk. We both work as consultants and develop our own products (such as Allie). We are curious, focused on solving challenging problems and deliver on our deadlines.</p>
+            <p class="description">We support young entrepreneurs in Sweden with both mentorship and (when feasible) donations/sponsorship. It's a way of paying forward the help we got as young. If you're reading this page you might have come from one of those. Please support young people and pay forward. We help them stand on their own legs.</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>
